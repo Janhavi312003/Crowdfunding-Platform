@@ -67,4 +67,4 @@ npm run dev
 ## 👥 Contributors
 
 - [Janhavi Sonurkar](https://github.com/Janhavi312003)
-- Anish Singh
+- [Anish Singh](https://github.com/anishsingh90)
